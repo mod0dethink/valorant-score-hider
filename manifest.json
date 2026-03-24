@@ -1,0 +1,29 @@
+{
+  "manifest_version": 1,
+  "type": "WebApp",
+  "meta": {
+    "name": "valorant-score-hider",
+    "version": "1.0.0.0",
+    "minimum-overwolf-version": "0.0.0.0",
+    "author": "sena",
+    "description": "Hides Valorant score",
+    "icon": "icons/icon.png"
+  },
+  "permissions": ["GameInfo"],
+  "data": {
+    "start_window": "index",
+    "windows": {
+      "index": {
+        "file": "index.html",
+        "transparent": true,
+        "resizable": false,
+        "always_on_top": true,
+        "input_passthrough": true,
+        "size": {
+          "width": 800,
+          "height": 600
+        }
+      }
+    }
+  }
+}
